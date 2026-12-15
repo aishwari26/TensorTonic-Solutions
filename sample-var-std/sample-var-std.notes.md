@@ -38,3 +38,75 @@ Just like variance:
 
 - **Small standard deviation** = data points are clustered close to the average.
 - **Large standard deviation** = data points are spread far away from the average.
+
+
+
+
+
+NumPy automatically performs **element-wise subtraction**.
+
+Let's take an example:
+
+```
+y = np.array([2, 4, 6])mea = 4
+```
+
+Now we write:
+
+```
+devi = y - mea
+```
+
+What happens internally?
+
+NumPy subtracts `4` from **each element**:
+
+```
+[2 - 4, 4 - 4, 6 - 4]
+
+= [-2, 0, 2]
+```
+
+
+
+So:
+
+```
+devi = [-2, 0, 2]
+```
+
+
+
+y = np.asarray(x, dtype=float)
+
+mea = float(np.mean(y))
+`np.asarray()` converts the list into a NumPy array.
+
+- `np.mean(y)` calculates the average.
+- `float()` converts the result into a regular Python float.
+
+
+`devi` becomes:
+
+```
+[-2., 0., 2.]
+```
+
+It is a NumPy array!
+
+Therefore:
+
+```
+sqr = devi * devi
+```
+
+NumPy multiplies corresponding elements:
+
+```
+[-2 × -2, 0 × 0, 2 × 2]
+
+= [4., 0., 4.]
+```
+
+**Remember:** The operation `y - mea` produces a new NumPy array. That's why `devi * devi` works element-wise. 😊
+## **using only numpy the code can be**
