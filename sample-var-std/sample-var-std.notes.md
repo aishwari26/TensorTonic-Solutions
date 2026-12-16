@@ -109,4 +109,4 @@ NumPy multiplies corresponding elements:
 ```
 
 **Remember:** The operation `y - mea` produces a new NumPy array. That's why `devi * devi` works element-wise. 😊
-## **using only numpy the code can be**
+##
