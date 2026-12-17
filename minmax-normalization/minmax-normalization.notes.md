@@ -715,3 +715,17 @@ So:
 - `rangee &gt; eps` → normalize.
 
 That's why we use `&gt;` and not `&gt;=`. Equality belongs to the zero case.
+
+
+
+
+
+Yes, you could write:
+
+```
+normali = (X - mini) / (maxi - mini)
+```
+
+But **that would divide by zero for slices whose range is 0 or too small**.
+
+That's why we use `safe_range` in the normalization line.
