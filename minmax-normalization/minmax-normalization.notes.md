@@ -729,3 +729,43 @@ normali = (X - mini) / (maxi - mini)
 But **that would divide by zero for slices whose range is 0 or too small**.
 
 That's why we use `safe_range` in the normalization line.
+
+
+**Your condition has two values:**
+
+```
+condition = [[False, True]]
+```
+
+These two values represent the two columns:
+
+- Column 1 → False
+- Column 2 → True
+
+**2. Your normalized array has three rows:**
+
+```
+normali = [    [0, 0],    [0, 0.5],    [0, 1]]
+
+```
+
+np.where(
+
+    [[False, True],
+
+     [False, True],
+
+     [False, True]],
+
+    normali,
+
+    0.0
+
+)
+
+[False, True]    # condition
+
+[0, 0]           # normali
+
+result
+[0.0, 0]
